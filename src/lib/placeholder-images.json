@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "dashboard-hero",
+      "description": "A modern school campus",
+      "imageUrl": "https://images.unsplash.com/photo-1590579491624-f98f36d4c763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2Nob29sJTIwY2FtcHVzfGVufDB8fHx8MTc2MDczMTE3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school campus"
+    },
+    {
+      "id": "students-card",
+      "description": "A group of students",
+      "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHVkZW50c3xlbnwwfHx8fDE3NjA4MDI2NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students"
+    },
+    {
+      "id": "staff-card",
+      "description": "A group of teachers",
+      "imageUrl": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVhY2hlcnN8ZW58MHx8fHwxNzYwODAyNjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teachers"
+    },
+    {
+      "id": "classes-card",
+      "description": "A classroom",
+      "imageUrl": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc3Jvb218ZW58MHx8fHwxNzYwODAyNjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classroom"
+    }
+  ]
+}
